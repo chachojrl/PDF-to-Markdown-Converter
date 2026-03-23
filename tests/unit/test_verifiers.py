@@ -437,5 +437,3 @@ class TestQualityVerifierEdgeCases:
         similarity = quality_verifier._calculate_layout_similarity("", "")
         
         assert similarity == 0.0
-
-# Made with Bob

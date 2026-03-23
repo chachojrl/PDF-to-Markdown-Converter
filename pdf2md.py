@@ -378,5 +378,3 @@ def parse_page_range(pages_str: str) -> list:
 
 if __name__ == '__main__':
     main()
-
-# Made with Bob

@@ -383,5 +383,3 @@ class TestErrorHandling:
         except Exception:
             # Expected behavior
             pass
-
-# Made with Bob

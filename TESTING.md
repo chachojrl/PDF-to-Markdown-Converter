@@ -794,7 +794,3 @@ This testing infrastructure provides comprehensive validation of the PDF to Mark
 - **Flexible execution** with markers and filters
 
 Run tests regularly during development to catch issues early and maintain code quality.
-
----
-
-*Made with Bob*

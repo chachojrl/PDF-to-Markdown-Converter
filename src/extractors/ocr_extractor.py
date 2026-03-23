@@ -283,5 +283,3 @@ class OCRExtractor:
         except Exception as e:
             logger.warning(f"Error getting OCR languages: {e}")
             return ['eng']
-
-# Made with Bob

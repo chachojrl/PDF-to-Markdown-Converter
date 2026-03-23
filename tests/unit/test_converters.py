@@ -352,5 +352,3 @@ class TestMarkdownFormatting:
         
         assert isinstance(result, str)
         assert '-' in result or '•' in result
-
-# Made with Bob

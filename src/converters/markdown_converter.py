@@ -402,5 +402,3 @@ class MarkdownConverter:
         full_markdown = re.sub(r'\n{3,}', '\n\n', full_markdown)
         
         return full_markdown.strip() + '\n'
-
-# Made with Bob

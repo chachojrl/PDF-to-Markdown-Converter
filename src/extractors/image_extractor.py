@@ -264,5 +264,3 @@ class ImageExtractor:
         except Exception as e:
             logger.error(f"Error creating thumbnail: {e}")
             return False
-
-# Made with Bob

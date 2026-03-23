@@ -450,5 +450,3 @@ class QualityVerifier:
         except Exception as e:
             logger.error(f"Error saving report: {e}")
             raise
-
-# Made with Bob

@@ -182,5 +182,3 @@ class Packager:
         except Exception as e:
             logger.error(f"Error reading ZIP archive: {e}")
             raise
-
-# Made with Bob

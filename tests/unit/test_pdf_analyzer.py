@@ -237,5 +237,3 @@ class TestContentType:
         assert "scanned" in types
         assert "mixed" in types
         assert "empty" in types
-
-# Made with Bob

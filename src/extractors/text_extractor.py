@@ -255,5 +255,3 @@ class TextExtractor:
             raise
         
         return results
-
-# Made with Bob

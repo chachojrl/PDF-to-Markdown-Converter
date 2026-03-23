@@ -349,5 +349,3 @@ class TestExtractorIntegration:
         # For now, we ensure extractors don't crash on empty content
         result = text_extractor._blocks_to_text([])
         assert result == ""
-
-# Made with Bob

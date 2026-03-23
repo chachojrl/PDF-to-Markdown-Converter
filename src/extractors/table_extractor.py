@@ -231,5 +231,3 @@ class TableExtractor:
             logger.warning(f"Error detecting table regions: {e}")
         
         return regions
-
-# Made with Bob

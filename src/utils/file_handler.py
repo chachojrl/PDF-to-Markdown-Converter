@@ -227,5 +227,3 @@ class FileHandler:
         except ValueError:
             # If not relative, return absolute path
             return str(Path(filepath).absolute())
-
-# Made with Bob

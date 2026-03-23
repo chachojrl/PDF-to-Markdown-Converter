@@ -341,5 +341,3 @@ def pytest_collection_modifyitems(config, items):
         # Add integration marker to tests in integration directory
         if "integration" in str(item.fspath):
             item.add_marker(pytest.mark.integration)
-
-# Made with Bob

@@ -309,5 +309,3 @@ if __name__ == '__main__':
     
     print("-" * 50)
     print("✓ All test PDFs generated successfully!")
-
-# Made with Bob

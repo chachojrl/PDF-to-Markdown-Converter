@@ -164,5 +164,3 @@ class ConfigLoader:
             Complete configuration dictionary
         """
         return self.config.copy()
-
-# Made with Bob

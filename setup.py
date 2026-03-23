@@ -64,5 +64,3 @@ setup(
         "": ["config.yaml"],
     },
 )
-
-# Made with Bob

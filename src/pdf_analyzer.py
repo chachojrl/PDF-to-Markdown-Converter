@@ -253,5 +253,3 @@ class PDFAnalyzer:
         else:
             minutes = int(seconds / 60)
             return f"{minutes} minute{'s' if minutes > 1 else ''}"
-
-# Made with Bob
