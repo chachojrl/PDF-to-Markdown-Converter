@@ -1,0 +1,57 @@
+# PDF Processing
+pdf:
+  dpi: 300  # Resolution for image conversion
+  max_pages: 1000  # Maximum pages to process
+  
+# OCR Settings
+ocr:
+  language: "eng"  # Tesseract language
+  confidence_threshold: 60  # Minimum confidence %
+  preprocessing:
+    denoise: true
+    deskew: true
+    contrast_enhancement: true
+
+# Image Handling
+images:
+  extract: true
+  max_width: 1200  # Max image width in pixels
+  max_height: 1200  # Max image height in pixels
+  format: "png"  # Output format
+  quality: 85  # JPEG quality (if applicable)
+  
+# Markdown Conversion
+markdown:
+  heading_detection: "font_size"  # or "font_weight"
+  preserve_formatting: true
+  table_format: "github"  # GitHub-flavored Markdown
+  
+# Quality Verification
+verification:
+  enabled: true
+  thresholds:
+    character_diff_percent: 5.0
+    word_diff_percent: 3.0
+    text_similarity_min: 85.0
+    layout_similarity_min: 80.0
+  generate_report: true
+  
+# Output
+output:
+  directory: "output"
+  markdown_subdir: "markdown"
+  images_subdir: "images"
+  reports_subdir: "reports"
+  overwrite: false  # Overwrite existing files
+  create_zip: true  # Create ZIP archive of converted documents
+  keep_temp_files: false  # Keep temporary files after creating ZIP
+  zip_compression: "ZIP_DEFLATED"  # ZIP compression method
+  
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file: "logs/pdf2md.log"
+  console: true
+  format: "[%(asctime)s] [%(levelname)s] [%(name)s] %(message)s"
+
+# Made with Bob

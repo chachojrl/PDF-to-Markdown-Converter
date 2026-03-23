@@ -1,0 +1,32 @@
+# Development and Testing Dependencies for PDF-2-MD
+
+# Testing Framework
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.1
+pytest-asyncio>=0.21.0
+
+# Test Fixtures and Data Generation
+reportlab>=4.0.4
+fpdf2>=2.7.5
+Pillow>=10.0.0
+
+# Code Quality
+black>=23.7.0
+flake8>=6.1.0
+pylint>=2.17.5
+mypy>=1.5.0
+
+# Coverage and Reporting
+coverage>=7.3.0
+coverage-badge>=1.1.0
+
+# Mocking and Testing Utilities
+faker>=19.3.1
+factory-boy>=3.3.0
+
+# Performance Testing
+pytest-benchmark>=4.0.0
+
+# All production dependencies
+-r requirements.txt
